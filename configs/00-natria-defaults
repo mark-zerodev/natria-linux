@@ -1,0 +1,12 @@
+[org/gnome/desktop/interface]
+color-scheme='prefer-dark'
+gtk-theme='Colloid-Orange-Dark'
+icon-theme='Colloid-Orange-Dark'
+cursor-theme='Colloid-dark-cursors'
+
+[org/gnome/desktop/background]
+picture-uri='file:///usr/share/backgrounds/natria/ashish-kumar-senapati-uqHSe-zZN4A-unsplash.jpg'
+picture-uri-dark='file:///usr/share/backgrounds/natria/ashish-kumar-senapati-uqHSe-zZN4A-unsplash.jpg'
+
+[org/gnome/shell]
+enabled-extensions=['blur-my-shell@aunetx', 'auto-accent-colour@Wartybix']
